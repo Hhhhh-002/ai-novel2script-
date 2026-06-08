@@ -1,7 +1,9 @@
-# ✍️ 转笔为剧 — AI 小说转剧本工具
+# ✍️ 转笔为剧 — AI 小说转剧本工具 <span style="color:#d4a853;">（比赛作品 · 2人小组）</span>
 
 > 比赛题目：AI 辅助剧本创作工具  
 > 将小说文本自动转换为结构化剧本（YAML 格式），降低小说作者改编剧本的门槛。
+> 
+> **原仓库：** [goodddGrades/qiniuyun_contest](https://github.com/goodddGrades/qiniuyun_contest.git)
 
 ---
 
